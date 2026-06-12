@@ -1,1 +1,5 @@
-message
+1. git pull
+2. 작업
+3. git add
+4. git commit -> visual studio code
+5. git push
